@@ -1,1 +1,2 @@
-wip !
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Stylized&pause=1000&color=B5ECF7&center=true&vCenter=true&width=435&lines=Are+you+a+no1+fan+of+a+bear+%3F;Nominate+here+!)](https://git.io/typing-svg)  <img width="3472" height="2164" alt="6151" src="https://github.com/user-attachments/assets/6fd9d3ff-c64e-4ef7-b10d-6040286af025" />
+$${\color{lightskyblue}This \space is \space a \space complete \space wip \space i \space am \space very \space lazy.}$$
